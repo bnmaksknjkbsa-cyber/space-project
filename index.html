@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الفضاء والمجموعة الشمسية - حمدي إبراهيم حمدي القرش</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:'Segoe UI',Tahoma,Arial;
+  direction:rtl;
+  color:white;
+  background:radial-gradient(circle at top,#111,#000),
+  url('https://upload.wikimedia.org/wikipedia/commons/4/4c/Milky_Way_Arch.jpg') center/cover fixed;
+}
+nav{
+  position:fixed;top:0;width:100%;z-index:1000;
+  background:rgba(0,0,0,.9);
+  padding:15px;
+  text-align:center;
+}
+nav a{
+  color:#ffd700;
+  margin:0 10px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{color:white}
+header{
+  padding:120px 20px 80px;
+  text-align:center;
+  animation:fade 1.5s;
+}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+section{
+  background:rgba(0,0,0,.75);
+  margin:40px auto;
+  padding:35px;
+  max-width:1100px;
+  border-radius:25px;
+  animation:slide 1s;
+}
+@keyframes slide{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:25px;
+  text-align:center;
+}
+.card{
+  background:rgba(255,255,255,.05);
+  padding:15px;
+  border-radius:20px;
+  transition:.4s;
+}
+.card:hover{transform:scale(1.08);background:rgba(255,255,255,.15)}
+.card img{width:140px;height:140px;border-radius:50%}
+.planet{
+  text-align:center;
+}
+.planet img{width:260px;border-radius:50%;margin:20px 0}
+footer{
+  background:black;
+  padding:20px;
+  text-align:center;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#intro">مقدمة</a>
+  <a href="#system">الكواكب</a>
+  <a href="#end">خاتمة</a>
+</nav>
+
+<header id="home">
+  <h1>🌌 الفضاء والمجموعة الشمسية</h1>
+  <p>مشروع نهائي احترافي - من إعداد: حمدي إبراهيم حمدي القرش</p>
+</header>
+
+<section id="intro">
+<h2>مقدمة</h2>
+<p>
+الفضاء عالم شاسع مليء بالأسرار، يضم المجرات والنجوم والكواكب.
+وتُعد المجموعة الشمسية نظامًا دقيقًا تدور فيه الكواكب حول الشمس.
+</p>
+</section>
+
+<section id="system">
+<h2>الشمس والكواكب</h2>
+<div class="grid">
+<a href="#sun" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg"><p>الشمس</p></a>
+<a href="#mercury" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg"><p>عطارد</p></a>
+<a href="#venus" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg"><p>الزهرة</p></a>
+<a href="#earth" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg"><p>الأرض</p></a>
+<a href="#mars" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg"><p>المريخ</p></a>
+<a href="#jupiter" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg"><p>المشتري</p></a>
+<a href="#saturn" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg"><p>زحل</p></a>
+<a href="#uranus" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg"><p>أورانوس</p></a>
+<a href="#neptune" class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg"><p>نبتون</p></a>
+</div>
+</section>
+
+<section id="sun" class="planet"><h2>الشمس</h2><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg"><p>الشمس نجم ضخم يقع في مركز المجموعة الشمسية ويمنح الكواكب الضوء والحرارة.</p></section>
+<section id="mercury" class="planet"><h2>عطارد</h2><img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg"><p>أقرب كوكب إلى الشمس وأصغر كواكب المجموعة الشمسية.</p></section>
+<section id="venus" class="planet"><h2>الزهرة</h2><img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg"><p>يتميز بدرجة حرارة مرتفعة جدًا وغلاف جوي كثيف.</p></section>
+<section id="earth" class="planet"><h2>الأرض</h2><img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg"><p>الكوكب الوحيد المعروف بوجود حياة عليه.</p></section>
+<section id="mars" class="planet"><h2>المريخ</h2><img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg"><p>يُعرف بالكوكب الأحمر وهو هدف مهم لاستكشاف الفضاء.</p></section>
+<section id="jupiter" class="planet"><h2>المشتري</h2><img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg"><p>أكبر كوكب في المجموعة الشمسية.</p></section>
+<section id="saturn" class="planet"><h2>زحل</h2><img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg"><p>يتميز بحلقاته الجميلة.</p></section>
+<section id="uranus" class="planet"><h2>أورانوس</h2><img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg"><p>كوكب جليدي يدور بشكل مائل.</p></section>
+<section id="neptune" class="planet"><h2>نبتون</h2><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg"><p>أبعد كواكب المجموعة الشمسية.</p></section>
+
+<section id="end">
+<h2>خاتمة</h2>
+<p>
+يبقى الفضاء مصدر إلهام للبشرية، ومع كل اكتشاف جديد نزداد فهمًا للكون العظيم.
+</p>
+</section>
+
+<footer>
+<p>مشروع نهائي عن الفضاء © 2025 - إعداد: حمدي إبراهيم حمدي القرش</p>
+</footer>
+
+</body>
+</html>
